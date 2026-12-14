@@ -1,182 +1,261 @@
-# 🏫 dding-sroom-frontend
+<div align="center">
 
-[2025-MJU] 명지대학교 학생회관 4층 스터디룸 대여 서비스 - **띵스룸 (Frontend)**
+<img src="https://github.com/user-attachments/assets/db2ea3c7-272e-41dd-a0be-b3788b5798a4" width="100%" alt="띵스룸 DdingsRoom — 명지대학교 학생회관 스터디룸 & 휴게공간 예약 시스템" />
 
-🏆 2025 명지대학교 창의적 SW 프로그램 경진대회 장려상 수상작
+<br/><br/>
 
----
+<a href="https://www.ddingsroom.com"><img src="https://img.shields.io/badge/Live-ddingsroom.com-798DFD?style=for-the-badge" alt="Live" /></a>
+<img src="https://img.shields.io/badge/%EC%9A%B4%EC%98%81_%EC%A4%91-2025.09_~-22C55E?style=for-the-badge" alt="운영 중 2025.09~" />
+<img src="https://img.shields.io/badge/%ED%95%99%EC%83%9D%EC%A7%80%EC%9B%90%ED%8C%80-%EA%B3%B5%EC%8B%9D_%EC%B1%84%ED%83%9D-3D54E8?style=for-the-badge" alt="학생지원팀 공식 채택" />
+<img src="https://img.shields.io/badge/%EC%B0%BD%EC%9D%98%EC%A0%81_SW_%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C-%EC%9E%A5%EB%A0%A4%EC%83%81-F59E0B?style=for-the-badge" alt="창의적 SW 경진대회 장려상" />
+<a href="#-awards--press"><img src="https://img.shields.io/badge/%EC%96%B8%EB%A1%A0_%EB%B3%B4%EB%8F%84-5%EA%B1%B4-475569?style=for-the-badge" alt="언론 보도 5건" /></a>
 
-## 1. 서비스 개요
+<h3>띵스룸은 예약 시스템이 없어 발생한 학생회관 스터디룸 문제를 해결하여<br/>학교에 공식 채택된 예약 서비스입니다.</h3>
 
-> **띵스룸(DdingsRoom)**  
-> 명지대학교 학생회관 4층에 위치한 **1~5번 스터디룸을 쉽고 편리하게 예약**할 수 있도록 개발된 스터디룸 대여/관리 서비스입니다.
+<a href="https://www.ddingsroom.com"><b>🔗 서비스 바로가기</b></a> &nbsp;|&nbsp;
+<a href="https://www.ddingsroom.com/service-manual"><b>📖 이용 가이드</b></a> &nbsp;|&nbsp;
+<a href="https://github.com/DdingSroom/dding-sroom-frontend"><b>🌐 Frontend</b></a> &nbsp;|&nbsp;
+<a href="https://github.com/DdingSroom/dding-sroom-backend"><b>🔧 Backend</b></a>
 
-- 기존 **도서관 스터디룸 예약 앱**과 유사한 UI/UX 및 프로세스를 반영
-- 학생회관에서도 도서관과 동일한 방식으로 예약 가능
-- 예약 시스템을 통해 **공정한 사용 환경** 보장
-- **2025년 8월 17일 ~ 8월 31일 시범 운영**을 거쳐, 명지대학교 **학생지원팀의 승인 하에 9월 1일부터 학교 공식 시스템으로 운영 중**
+<br/><br/>
 
----
+| 👥 누적 가입자 | 📅 누적 예약 | 👀 누적 조회수 | 🏫 운영 공간 |
+| :---: | :---: | :---: | :---: |
+| **2,007명** | **15,113건** | **150,000+** | **9곳** |
 
-## 2. 기존 문제점과 한계
+<sub>2026.12.13 기준 &nbsp;|&nbsp; 가입자 & 예약: 서비스 DB(관리자 페이지) &nbsp;|&nbsp; 조회수: Google Analytics</sub>
 
-자유롭게 드나들 수 있었던 기존 ‘학생회관 스터디룸’에서는 다음과 같은 문제가 존재
+</div>
 
-| 문제점                  | 상세 내용                                                  |
-| ----------------------- | ---------------------------------------------------------- |
-| 장시간 자리 차지        | 일부 사용자가 장시간 자리를 차지해 대다수 학생이 사용 불가 |
-| 음식물 섭취 & 정리 미흡 | 음식물 섭취 후 뒷정리 부족 → 위생 저하                     |
-| 짐을 두고 방치          | 개인이 짐을 두고 장기간 독점 사용 → 공정성 저해            |
+<br/>
 
----
+## 📦 Repositories
 
-## 3. 띵스룸이 제시한 해결책
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DdingSroom/dding-sroom-frontend">🌐 dding-sroom-frontend</a></h3>
+      학생용 예약 서비스와 학생지원팀 관리자 페이지
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DdingSroom/dding-sroom-backend">🔧 dding-sroom-backend</a></h3>
+      인증, 예약, 커뮤니티, 건의, 관리자 API
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+      <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square" alt="Amazon S3" />
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+    </td>
+  </tr>
+</table>
 
-띵스룸은 **도서관 앱 수준의 스마트한 예약 시스템**을 학생회관에 그대로 도입
+<br/>
 
-- **명확한 예약 시스템 도입**  
-  예약 없이는 사용 불가 → 모든 학생이 동등하게 이용
-- **시간별 사용 관리**  
-  예약 시간 준수 → 불필요한 독점 방지
-- **예약 내역 기반 관리**  
-  사용 내역 및 시간 확인·조정 가능
-- **건의하기 기능**  
-  보드마카 부족·위생 문제 등 불편사항을 쉽게 전달  
-  사용자 의견 기반 개선 가능
+## 🎬 Demo
 
----
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>예약하기</b><br/>
+      <sub>오늘 & 내일 현황 확인, 입실 시간 선택, 1, 2시간 단위 예약</sub>
+    </td>
+    <td align="center" width="50%">
+      <b>공지, 커뮤니티, 건의/신고</b><br/>
+      <sub>학생지원팀 공지, 일반 & 분실물 게시판, 사진 첨부 건의</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/5408fe96-8361-4114-895d-fbec54c490f3" width="300" alt="예약 흐름 데모" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/d215fca0-1bcc-4bda-adf7-19b6ab76657d" width="300" alt="공지, 커뮤니티, 건의 데모" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>관리자 페이지 (학생지원팀)</b><br/>
+      <sub>대시보드, 날짜별 예약, 사용자 관리, 건의 내역, 스터디룸 상태 관리 (개인정보는 블러 처리)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://github.com/user-attachments/assets/96b7b300-2bf2-4b07-a063-059da042559f" width="100%" alt="관리자 페이지 데모" /></td>
+  </tr>
+</table>
 
-## 4. 주요 기능 소개
+<br/>
 
-### 🔑 회원가입
+## 🧭 Problem — 해결하려던 문제
 
-학교 이메일(@mju.ac.kr) 인증 → 비밀번호/닉네임 설정 → 개인정보 처리방침 동의 후 완료  
-<img width="335" height="718" alt="Image" src="https://github.com/user-attachments/assets/ddb82cd8-4561-4ffa-b150-13dc0d649de7" />
-<img width="336" height="721" alt="Image" src="https://github.com/user-attachments/assets/25d1783e-b0d4-4d2d-83af-d5f35e18d619" />
-<img width="333" height="719" alt="Image" src="https://github.com/user-attachments/assets/3f4296ce-1c61-4647-aa02-130489e5d6c3" />
-<img width="334" height="720" alt="Image" src="https://github.com/user-attachments/assets/250b1ed7-39c5-49ca-a6f8-d42c0e3b07a0" />
+학생회관 4층 스터디룸은 예약 시스템 없이 운영되어 장시간 점유와 무단 사용이 반복되었고, 이용 현황을 확인할 방법이 없었습니다.
 
----
+| | 🙋 학생 | 🏫 학생지원팀 |
+| --- | --- | --- |
+| **공정성** | 짐으로 자리 맡기, 특정 개인 & 단체의 장시간 독점 | 무단 사용 신고가 들어와도 사실 확인이 어려움 |
+| **위생 & 관리** | 음식물, 쓰레기, 개인 물품 방치 | 이용자를 알 수 없어 책임을 묻기 어려움 |
+| **현황 파악** | 빈 방이 있는지 직접 가서 확인 | 이용 현황과 수요 데이터가 없음 |
 
-### 🔓 로그인
+학생지원팀에 예약 시스템 도입을 제안했고, 승인을 받아 학교 공식 서비스로 개발했습니다.
 
-가입한 이메일/비밀번호 입력 후 로그인 → 홈으로 이동  
-<img width="335" height="718" alt="Image" src="https://github.com/user-attachments/assets/ebf659c5-3aa3-4d9d-9b13-289eca7b18ee" />
+<details>
+<summary>📎 문제 정의 & 해결 방향 원본 이미지</summary>
+<br/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6bf22931-ca92-4fb0-9fcc-75d0a9a1ba52" width="80%" alt="기존 스터디룸 이용의 문제점" />
+  <img src="https://github.com/user-attachments/assets/55bab86b-3409-46a4-9af8-d456258cf3e9" width="80%" alt="예약 기반 운영으로의 해결 방향" />
+</p>
+</details>
 
----
+<br/>
 
-### 🗓️ 예약하기
+## 📈 Impact — 운영 성과
 
-오늘/내일 탭에서 원하는 방과 시간 선택 → 예약 단위: 1~2시간 → 연속 예약 제한  
-<img width="333" height="720" alt="Image" src="https://github.com/user-attachments/assets/f760e7f1-2f1a-4e59-8c4c-d96ea33e254a" />
-<img width="333" height="718" alt="Image" src="https://github.com/user-attachments/assets/16d89973-aaa6-441b-b66a-397b1b689e55" />
-<img width="332" height="722" alt="Image" src="https://github.com/user-attachments/assets/16c5ec69-82e2-4456-b01e-6572c01a0216" />
-<img width="332" height="717" alt="Image" src="https://github.com/user-attachments/assets/0cc34f68-57a9-43da-a917-47abb1363de1" />
+### 해결한 문제
 
----
+| 띵스룸 이전 | 띵스룸 이후 |
+| --- | --- |
+| ❌ 짐으로 자리를 맡고 하루 종일 독점 | ✅ **1인 하루 최대 2시간**, 1, 2시간 단위 예약, 같은 방 연속 예약 차단 |
+| ❌ 무단 사용을 확인하거나 막을 방법이 없음 | ✅ 실시간 예약 현황 공개, **미예약 사용자 신고**, 관리자 **예약 강제 취소** |
+| ❌ 위생 & 파손 책임을 물을 수 없음 | ✅ **학교 이메일(@mju.ac.kr) 인증**으로 이용자 특정 |
+| ❌ 빈 방을 확인하려면 직접 가 봐야 함 | ✅ 9개 공간의 오늘 & 내일 현황을 **휴대폰으로 바로 확인** |
+| ❌ 학생지원팀에 이용 데이터가 없음 | ✅ **관리자 대시보드**로 예약, 사용자, 공간 상태를 직접 관리 |
+| ❌ 불편을 전할 창구가 없음 | ✅ **사진 첨부 건의 & 신고** → 관리자 답변 (약 80건 접수) |
 
-### 👤 마이페이지
+### 성장 추이
 
-내 예약 내역 확인 및 취소, 닉네임/비밀번호 변경, 로그아웃/회원탈퇴  
-<img width="333" height="718" alt="Image" src="https://github.com/user-attachments/assets/bf173927-d1f6-46ec-bb0d-40e211c7c91c" />
-<img width="334" height="719" alt="Image" src="https://github.com/user-attachments/assets/109e7e39-4bb2-4d83-888d-d0bb8847fb13" />
-<img width="333" height="718" alt="Image" src="https://github.com/user-attachments/assets/60c96de6-5fb1-4bfa-b860-96a3aeb4390e" />
-<img width="333" height="721" alt="Image" src="https://github.com/user-attachments/assets/4f2126b7-4528-4386-88e1-b2e1c47cf4c4" />
-<img width="331" height="716" alt="Image" src="https://github.com/user-attachments/assets/329d94d1-afe4-4a32-9112-afa6faa7f03a" />
-<img width="332" height="721" alt="image" src="https://github.com/user-attachments/assets/4561db55-3b0f-4d71-ba56-fece032c62d2" />
-<img width="333" height="721" alt="Image" src="https://github.com/user-attachments/assets/0d696082-e95a-48c2-9a87-ca994ee4a228" />
+| 기준일 | 누적 가입자 | 누적 예약 | 누적 조회수 |
+| --- | ---: | ---: | ---: |
+| 2026.03.12 | 603명 | 3,381건 | 3.4만 |
+| 2026.04 | 850여 명 | 5,460건 | 4.5만 |
+| **2026.12.13** | **2,007명** | **15,113건** | **15만** |
 
----
+9개월 동안 가입자는 3.3배, 누적 예약은 4.5배 늘었습니다. 가입자 1명당 평균 약 7.5회 예약했습니다.
 
-### 🔓 비밀번호 재설정
+### 트래픽
 
-학교 이메일(@mju.ac.kr) 인증 → 비밀번호 재설정 → 완료  
-<img width="335" height="719" alt="Image" src="https://github.com/user-attachments/assets/bb61cf46-1bd9-4a96-8bf4-3c59a39b7f71" />
-<img width="333" height="719" alt="Image" src="https://github.com/user-attachments/assets/42424af8-ad48-4b52-b07e-56723da9198b" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/58157868-5fd6-4170-a08a-185ba01dc74c" width="90%" alt="Google Analytics 일별 조회수 (2025.09.01 ~ 2026.12.13)" />
+  <br/><sub>Google Analytics 일별 조회수 (2025.09.01 ~ 2026.12.13) &nbsp;|&nbsp; 누적 활성 사용자 8.9천 명, 세션 4.2만 회</sub>
+</p>
 
----
 
-### 💬 커뮤니티
+<br/>
 
-자유글, 질문/답변, 공간 후기 공유  
-<img width="334" height="718" alt="Image" src="https://github.com/user-attachments/assets/49d8b220-6a0a-4439-af5f-9b8c64d3d5da" />
-<img width="334" height="721" alt="Image" src="https://github.com/user-attachments/assets/7ff79cb9-72dd-480f-98a3-4516025f8e87" />
-<img width="332" height="721" alt="Image" src="https://github.com/user-attachments/assets/6bee850f-3f9c-4b57-90ba-62fe5424bcd0" />
+## ✨ Features
 
----
+### 🙋 학생
 
-### 📝 건의하기
+| 기능 | 설명 |
+| --- | --- |
+| **예약** | 오늘 & 내일 9개 공간 현황(예약 가능, 예약됨, 지난 시간), 10분 단위 입실 시간, 퇴실은 1, 2시간 뒤만 선택, 휴게공간 4는 장애 학생 전용 |
+| **홈** | 오늘의 혼잡도, 내가 예약한 방, 처음 온 사용자를 위한 이용 가이드 |
+| **마이페이지** | 예약 내역 조회 & 취소, 내가 쓴 글 & 댓글, 비밀번호 재설정, 회원 탈퇴 |
+| **회원가입 & 로그인** | @mju.ac.kr 이메일 인증, 로그인 유지 |
+| **커뮤니티** | 일반 게시판, 분실물 게시판 |
+| **건의/신고** | 6개 분류(분실물, 기물 파손, 시설 고장, 소음, 미예약 사용자, 기타), 장소 지정, 사진 최대 5장, 처리 내역 확인 |
+| **공지사항** | 학생지원팀 공지 확인 |
 
-스터디룸 내 불편사항(위생, 보드마카 부족 등)을 간편하게 전달  
-<img width="332" height="720" alt="Image" src="https://github.com/user-attachments/assets/9f0e3127-686a-4a04-82a6-b66293ac8dd1" />
-<img width="333" height="720" alt="image" src="https://github.com/user-attachments/assets/84d30c69-aeb6-43b9-a9af-56cfbc24c4e3" />
+### 🏫 학생지원팀 (관리자)
 
----
+| 메뉴 | 설명 |
+| --- | --- |
+| **대시보드** | 오늘 & 내일 예약, 최근 커뮤니티 글, 답변 대기 건의를 한 화면에 |
+| **날짜별 예약 현황 & 예약 목록** | 날짜별 예약 확인, 무단 이용 & 노쇼 대응용 **예약 강제 취소**, 전체 예약 이력 |
+| **사용자 관리** | 가입자 조회 & 상세 정보, 이용 제한(차단) |
+| **건의 내역** | 분류, 장소, 답변 여부로 필터링하고 답변 |
+| **스터디룸 관리** | 공간별 상태 전환 (예약 가능, 사용 중, 점검 중) |
+| **커뮤니티 & 공지사항 관리** | 게시글 관리, 공지 작성 |
 
-### 📢 공지사항
+<details>
+<summary>🗺️ 유저 플로우 (학생 & 학생지원팀)</summary>
+<br/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/790b56b9-de39-4e4a-b6dc-aca92b29f124" width="80%" alt="학생 유저 플로우" />
+  <img src="https://github.com/user-attachments/assets/fdd2364b-6337-4739-96c7-00b2a7941f52" width="80%" alt="학생지원팀 유저 플로우" />
+</p>
+</details>
 
-관리자(학생지원팀)가 등록한 공지가 실시간으로 사용자 화면에 반영  
-<img width="336" height="721" alt="Image" src="https://github.com/user-attachments/assets/1d7e6676-9a63-4b44-b4fd-8b308301ed2d" />
+<br/>
 
----
 
-### 🛠️ 관리자 페이지
+## 🏆 Awards & Press
 
-학생지원팀 전용 페이지 → 예약 현황, 유저 관리, 건의사항 확인, 공지 등록 가능  
-<img width="1440" height="812" alt="image" src="https://github.com/user-attachments/assets/b25b72ad-140e-4e00-bb0b-b89bd96607da" />
-<img width="1440" height="813" alt="image" src="https://github.com/user-attachments/assets/98b59874-7e14-40f6-a08f-a4184905be49" />
-<img width="1440" height="812" alt="image" src="https://github.com/user-attachments/assets/627f7453-a393-4c7b-9733-1103e688406e" />
-<img width="1439" height="811" alt="image" src="https://github.com/user-attachments/assets/614628b2-9b46-4b95-8f72-0371f7b0e55b" />
-<img width="1440" height="813" alt="image" src="https://github.com/user-attachments/assets/8f4123c8-32b9-47a3-a86e-8f43cd2aabaf" />
-<img width="1440" height="812" alt="image" src="https://github.com/user-attachments/assets/d18fc9f8-7d30-4eb4-8287-2470c42220df" />
-<img width="1439" height="812" alt="image" src="https://github.com/user-attachments/assets/8346bcd0-a926-4b81-8150-f4f85032241b" />
-<img width="1440" height="813" alt="image" src="https://github.com/user-attachments/assets/3ed3a791-a1e5-4d8b-9a37-dd0a13682a2e" />
+<table>
+  <tr>
+    <td>
+      <b>🏆 제4회 2025학년도 명지대학교 창의적 SW 프로그램 경진대회 — 장려상 2025.10.17 시상</b><br/>
+        <br/>
+      <b>📰 언론 보도 및 학교 공식 소개</b>
+      <ul>
+        <li><a href="https://mju.ac.kr/mjukr/303/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbWp1a3IlMkYxNjclMkYyMzE4MzIlMkZhcnRjbFZpZXcuZG8lM0Y%3D">명지대학교 공식 홈페이지</a></li>
+        <li><a href="https://www.joongang.co.kr/article/25428010">중앙일보</a></li>
+        <li><a href="https://lifenlearning.chosun.com/pan/site/data/html_dir/2026/05/13/2026051302886.html">조선일보</a></li>
+        <li><a href="https://news.unn.net/news/articleView.html?idxno=592501">한국대학신문</a></li>
+        <li><a href="https://edu.donga.com/news/articleView.html?idxno=107512">에듀동아</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## 5. 예약 프로세스
+## 👥 Team
 
-- 학생 1명이 스터디룸을 예약 가능
-- 예약 단위: **1시간 또는 2시간**
-- 동일 룸에서 연속 예약 불가
-- 예약 가능 범위: **당일 및 익일**
+### 1차 — 서비스 개발 및 런칭 (2025)
 
----
+<table>
+  <tr>
+    <th align="left" colspan="1">Frontend</th>
+  </tr>
+  <tr>
+    <td align="center" width="190"><a href="https://github.com/u-zzn"><img src="https://github.com/u-zzn.png" width="80" alt="정유진" /></a><br/><b>정유진</b><br/><sub>Frontend Lead & PM</sub><br/><sub><a href="https://github.com/u-zzn">@u-zzn</a></sub></td>
+  </tr>
+</table>
 
-## 6. 기술 스택 (Frontend)
+<table>
+  <tr>
+    <th align="left" colspan="4">Backend</th>
+  </tr>
+  <tr>
+    <td align="center" width="190"><a href="https://github.com/euntaek4187"><img src="https://github.com/euntaek4187.png" width="80" alt="최은택" /></a><br/><b>최은택</b><br/><sub>Backend Lead & PM & Infra</sub><br/><sub><a href="https://github.com/euntaek4187">@euntaek4187</a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/woorichicken"><img src="https://github.com/woorichicken.png" width="80" alt="정경훈" /></a><br/><b>정경훈</b><br/><sub>Backend Developer</sub><br/><sub><a href="https://github.com/woorichicken">@woorichicken</a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/kyb65"><img src="https://github.com/kyb65.png" width="80" alt="김예본" /></a><br/><b>김예본</b><br/><sub>Backend Developer</sub><br/><sub><a href="https://github.com/kyb65">@kyb65</a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/jinwon0107"><img src="https://github.com/jinwon0107.png" width="80" alt="최진원" /></a><br/><b>최진원</b><br/><sub>Backend Developer</sub><br/><sub><a href="https://github.com/jinwon0107">@jinwon0107</a></sub></td>
+  </tr>
+</table>
 
-- **Framework:** ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-- **Language:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-- **State Management:** ![Zustand](https://img.shields.io/badge/Zustand-764ABC?style=for-the-badge&logo=react&logoColor=white)
-- **Styling:** ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-- **Deploy:** ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+### 2차 — 서비스 고도화 및 운영
 
----
+<table>
+  <tr>
+    <th align="left" colspan="3">Frontend</th>
+  </tr>
+  <tr>
+    <td align="center" width="190"><a href="https://github.com/u-zzn"><img src="https://github.com/u-zzn.png" width="80" alt="정유진" /></a><br/><b>정유진</b><br/><sub>Frontend Lead & PM</sub><br/><sub><a href="https://github.com/u-zzn">@u-zzn</a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/odukong"><img src="https://github.com/odukong.png" width="80" alt="오수빈" /></a><br/><b>오수빈</b><br/><sub>Frontend Developer</sub><br/><sub><a href="https://github.com/odukong">@odukong</a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/Sohyunnnn"><img src="https://github.com/Sohyunnnn.png" width="80" alt="박소현" /></a><br/><b>박소현</b><br/><sub>Frontend Developer</sub><br/><sub><a href="https://github.com/Sohyunnnn">@Sohyunnnn</a></sub></td>
+  </tr>
+</table>
 
-## 7. 프로젝트 배포 및 링크
+<table>
+  <tr>
+    <th align="left" colspan="1">Backend</th>
+  </tr>
+  <tr>
+    <td align="center" width="190"><a href="https://github.com/euntaek4187"><img src="https://github.com/euntaek4187.png" width="80" alt="최은택" /></a><br/><b>최은택</b><br/><sub>Backend Lead & PM & Infra</sub><br/><sub><a href="https://github.com/euntaek4187">@euntaek4187</a></sub></td>
+  </tr>
+</table>
 
-- 공식 서비스 페이지: [https://www.ddingsroom.com/](https://www.ddingsroom.com/)
-- 운영 현황: **2025년 8월 17일 ~ 8월 31일 시범 운영 완료 후, 9월 1일부터 공식 운영 중**
+<br/>
 
----
-
-## 8. 향후 계획 (Frontend)
-
-1. 서비스 내 **건의하기 기능** 및 **띵스룸 공식 이메일**을 통해 들어오는 사용자 요구사항과 학생지원팀의 요청을 상시 확인하고 반영하여 서비스 디벨롭
-2. **Typescript로 마이그레이션** 진행 → 코드 안정성과 유지보수성 강화
-
----
-
-## 👥 팀원 소개
-
-| 역할               | 이름   | GitHub                                            |
-| ------------------ | ------ | ------------------------------------------------- |
-| 📋 Product Manager | 정유진 | [GitHub 바로가기](https://github.com/hello-yujin) |
-| 📋 Product Manager | 최은택 | [GitHub 바로가기](https://github.com/euntaek4187) |
-| 🌐 Frontend        | 정유진 | [GitHub 바로가기](https://github.com/hello-yujin) |
-| 🔧 Backend         | 최은택 | [GitHub 바로가기](https://github.com/euntaek4187) |
-| 🔧 Backend         | 정경훈 | [GitHub 바로가기](https://github.com/agi040922)   |
-| 🔧 Backend         | 김예본 | [GitHub 바로가기](https://github.com/kyb65)       |
-| 🔧 Backend         | 최진원 | [GitHub 바로가기](https://github.com/jinwon0107)  |
-
----
+<div align="center">
+<sub>서비스 기술 문의 ddingsroom2025@gmail.com &nbsp;|&nbsp; 운영 문의 명지대학교 학생지원팀</sub>
+</div>
